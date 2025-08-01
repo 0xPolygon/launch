@@ -10,7 +10,7 @@ networks:
 services:
 
   heimdall0:
-    image: "maticnetwork/heimdall:${HEIMDALL_TAG}"
+    image: "0xPolygon/heimdall-v2:${HEIMDALL_TAG}"
     command: >
       bash -c "
         if [ ! -f \"/root/.heimdalld/config/config.toml\" ]
@@ -44,7 +44,7 @@ services:
       - "26656:26656"
     
   bor0:
-    image: "maticnetwork/bor:${BOR_TAG}"
+    image: "0xPolygon/bor:${BOR_TAG}"
     container_name: bor0
     command: >
       sh -c "
